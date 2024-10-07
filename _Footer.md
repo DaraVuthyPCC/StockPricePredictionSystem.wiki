@@ -11,3 +11,5 @@
 [Task5Report_104821247.pdf](https://github.com/user-attachments/files/17084200/Task5Report_104821247.pdf)
 
 [Task6Report_104821247.pdf](https://github.com/user-attachments/files/17220194/Task6Report_104821247.pdf)
+
+[Task7Report_104821247.pdf](https://github.com/user-attachments/files/17276049/Task7Report_104821247.pdf)
